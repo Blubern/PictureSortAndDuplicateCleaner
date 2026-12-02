@@ -39,7 +39,7 @@ dotnet build PictureSortAndDuplicateCleaner.slnx
 dotnet test  PictureSortAndDuplicateCleaner.slnx
 ```
 
-Requires the .NET SDK 10.0 or newer.
+Requires the .NET SDK 11.0 or newer.
 
 ## Prebuilt Releases
 
@@ -91,7 +91,7 @@ settings, the first launch may need explicit approval in macOS security settings
 ## Run Locally
 
 The example below runs the command-line project from source with `dotnet run`,
-which requires the .NET SDK 10.0 or newer. Use Docker if you do not want to
+which requires the .NET SDK 11.0 or newer. Use Docker if you do not want to
 install the SDK on the host.
 
 ```powershell
